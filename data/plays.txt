@@ -1,12 +1,1 @@
-// Plays
-// # A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
-// A
-
-// M
-
-// S
-A Streetcar Named Desire
-Subtitles (en)
-Young Vic Theatre | September 16, 2014 | Pro-Shot | MP4 (HD), 2.17GB
-Cast: Gillian Anderson (Blanche DuBois), Ben Foster (Stanley Kowalski), Vanessa Kirby (Stella Kowalski), Corey Johnson (Harold 'Mitch' Mitchell), Troy Glasgow (Pablo Gonzales), Clare Burt (Eunice), Branwell Donaghey (Steve), Otto Farrant (Young Collector), Lachele Carl (A Mexican Woman), Nicholas Gecks (Doctor), Stephanie Jacob (A Nurse), Claire Prempeh (A Strange Woman)
-https://encora.it/recordings/11712
+// Moved to videos.txt, which is kept in sync from the Google Doc.
