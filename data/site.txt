@@ -1,4 +1,4 @@
-Updated: November 25, 2026
+Updated: December 1, 2026
 // SITE INFO
 // Status can be: open | closed | limited
 // Status note: an extra line shown on the home page
